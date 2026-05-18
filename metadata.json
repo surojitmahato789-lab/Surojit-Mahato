@@ -1,0 +1,6 @@
+{
+  "name": "Eco Guardian",
+  "description": "A comprehensive mobile app for environmental tracking, waste identification via AI, real-time AQI search, and community upcycling. Features include TrashLens (AI waste scanner), BreathSafe (AQI & Diet Advisor), and an interactive pollution heatmap.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
